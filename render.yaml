@@ -11,9 +11,9 @@ services:
         value: "01613942402"
       - key: OWNER_PHONE
         value: "03048619226"
-      - key: OWNER_CHAT_ID
+      - key: t.me/srhk769
         sync: false
-      - key: OWNER_USERNAME
+      - key: @SAMIRKey2026bot
         value: ""
-      - key: ADMIN_PASS
+      - key: @samir@@@
         sync: false
