@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: telegram-key-admin-bot
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python main.py
+    envVars:
+      - key: BOT_TOKEN
+        value: "9223141910:AAGYmpJAqxPrhG1ecx73WVfLb8yLVoSPKAA"
+      - key: BKASH_NUMBER
+        value: "01613942402"
+      - key: OWNER_PHONE
+        value: "03048619226"
+      - key: OWNER_CHAT_ID
+        sync: false
+      - key: OWNER_USERNAME
+        value: ""
+      - key: ADMIN_PASS
+        sync: false
