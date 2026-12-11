@@ -6,7 +6,7 @@ services:
     buildCommand: pip install -r requirements.txt
     startCommand: python main.py
     envVars:
-      - key: BOT_TOKEN
+      - key: 9223141910:AAGYmpJAqxPrhG1ecx73WVfLb8yLVoSPKAA
         sync: false
-      - key: ADMIN_ID
+      - key: 8608283720
         sync: false
